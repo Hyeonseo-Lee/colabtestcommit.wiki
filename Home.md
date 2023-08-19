@@ -374,6 +374,8 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 ---
 ### 5. 향후 개선 방향
 
+Through this project, we applied TLS authentication to MQTT communication between Arduino and Raspberry Pi to improve the security of data transmission. In the future, we will consider introducing stronger encryption technologies and optimizing the network of various sensor and device combinations.
+
 ---
 ### 6. References
 
