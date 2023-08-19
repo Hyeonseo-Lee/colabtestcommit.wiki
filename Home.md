@@ -1,7 +1,7 @@
 📌 MQTT(Message Queueing Telemetry Transport)
 ---
-✔️ 서론 및 목적
-- 아두이노와 라즈베리파이로부터 HiveMQ 브로커로 센서 데이터와 사진을 안전하게 보내기 위해 TLS 인증 및 MQTT 통신을 적용한 IoT 보안 전송을 목적으로 한다.
+✔️ Purpose
+- It aims to secure IoT transmission using TLS authentication and MQTT communication to safely send sensor data and photos from Arduino and Raspberry Pi to HiveMQ brokers.
 
 ✔️ 시스템 구조
 - 2개의 아두이노 (센서 데이터 제공)
@@ -372,13 +372,15 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 </details>
 
 ---
-### 5. 향후 개선 방향
+### 5. Conclusions
 
 Through this project, we applied TLS authentication to MQTT communication between Arduino and Raspberry Pi to improve the security of data transmission. In the future, we will consider introducing stronger encryption technologies and optimizing the network of various sensor and device combinations.
 
 ---
 ### 6. References
 
+﻿https://www.hivemq.com/article/mqtt-on-arduino-nodemcu-esp8266-hivemq-cloud/
+﻿https://www.hivemq.com/article/mqtt-client-library-paho-python/
 
 
 
