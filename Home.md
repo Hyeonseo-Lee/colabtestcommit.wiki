@@ -14,6 +14,7 @@
 - Adafruit MQTT 라이브러리를 이용하여 HiveMQ Broker와 연결
 - SSL/TLS 연결 설정 및 인증서와 개인 키 로드
 - HiveMQ Broker에 센서 데이터 JSON 형식으로 publish
+- 비밀번호 및 인증서 파일을 별도로 보관하여 코드에서 분리, 보안 성능 향상
 
 💻 code
 <details>
