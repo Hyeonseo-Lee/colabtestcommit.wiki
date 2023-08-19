@@ -8,8 +8,12 @@
 - 라즈베리파이 (사진 캡처 및 제공)
 - HiveMQ Broker (데이터 수신 및 릴레이)
 --- 
-### 1. Arduino
+### 1. 아두이노 센서 데이터 처리 및 전송
 
+- 센서 데이터 수집 및 JSON 형태화
+- Adafruit MQTT 라이브러리를 이용하여 HiveMQ Broker와 연결
+- SSL/TLS 연결 설정 및 인증서와 개인 키 로드
+- HiveMQ Broker에 센서 데이터 JSON 형식으로 publish
 
 💻 code
 <details>
