@@ -327,12 +327,14 @@ if __name__ == '__main__':
 
 <details>
     <summary> User information </summary>
+
 ```sh
 mqttUserName = "HyeonseoLee"
 mqttPassword = "****"
 mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 
 ```
+
 </details>
 
 
