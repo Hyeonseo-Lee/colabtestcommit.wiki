@@ -307,23 +307,12 @@ if __name__ == '__main__':
 </details>
 
 
-<details>
-    <summary> User information </summary>
-
-```sh
-const char* ssid = "AndroidHotspot06_A2_F1";
-const char* password = "****";
-const char* mqttUsername = "HyeonseoLee";
-const char* mqttPassword = "****";
-
-```
 ```sh
 mqttUserName = "HyeonseoLee"
 mqttPassword = "****"
 mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 
 ```
-
 
 </details>
 
