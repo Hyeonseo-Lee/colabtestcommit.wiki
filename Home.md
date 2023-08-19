@@ -226,6 +226,12 @@ const char* mqttPassword = "****";
 
 📷 View
 <details>
+    <summary> Arduino </summary>
+<![image](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/288bfbf1-431a-4fa5-84ca-042a74988861)>
+
+</details>
+
+<details>
     <summary> MQTT explorer </summary>
 <img width="751" alt="KakaoTalk_20230816_164047568" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/582e7330-9de1-4d1d-ba6a-052f077223a3">
 
