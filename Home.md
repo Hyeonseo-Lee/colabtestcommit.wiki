@@ -225,6 +225,10 @@ const char* mqttPassword = "****";
 </details>
 
 📷 View
+<details>
+    <summary> MQTT explorer </summary>
+
+</details>
 
 ---
 
