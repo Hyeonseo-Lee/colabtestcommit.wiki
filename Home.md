@@ -380,6 +380,7 @@ Through this project, we applied TLS authentication to MQTT communication betwee
 ### 6. References
 
 ﻿https://www.hivemq.com/article/mqtt-on-arduino-nodemcu-esp8266-hivemq-cloud/
+
 ﻿https://www.hivemq.com/article/mqtt-client-library-paho-python/
 
 
