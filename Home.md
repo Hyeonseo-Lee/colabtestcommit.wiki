@@ -232,6 +232,13 @@ const char* mqttPassword = "****";
 </details>
 
 ---
+###2. 라즈베리파이 이미지 캡처 및 전송
+
+- libcamera 라이브러리를 사용하여 사진 캡처 및 디스크 저장
+- 저장된 사진을 base64로 인코딩하여 JSON 형식으로 변환
+- paho-mqtt 라이브러리를 사용하여 Hive Broker와 연결
+- SSL/TLS 연결 설정 및 인증서와 개인 키 로드
+- HiveMQ Broker에 이미지 데이터 JSON 형식으로 publish
 
 <details>
     <summary> Raspberry pi </summary>
