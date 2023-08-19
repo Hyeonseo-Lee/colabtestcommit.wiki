@@ -227,7 +227,8 @@ const char* mqttPassword = "****";
 📷 View
 <details>
     <summary> Arduino </summary>
-<![image](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/288bfbf1-431a-4fa5-84ca-042a74988861)>
+
+<![image](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/d037542d-b782-4274-a63d-f8aa62c4d863)>
 
 </details>
 
