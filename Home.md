@@ -13,7 +13,7 @@
 
 💻 code
 <details>
-    <summary> Arduino </summary>
+    <summary> Sensor </summary>
 
 ```sh
 #include <WiFi.h>
