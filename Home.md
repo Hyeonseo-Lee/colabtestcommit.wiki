@@ -8,7 +8,7 @@
 - 라즈베리파이 (사진 캡처 및 제공)
 - HiveMQ Broker (데이터 수신 및 릴레이)
 --- 
-## 1. Arduino
+### 1. Arduino
 
 
 💻 code
@@ -206,6 +206,18 @@ void printInSerial(sensorData sensorData, char* currentTime) {
 
 ```
 
+</details>
+
+<details>
+    <summary> User information </summary>
+
+```sh
+const char* ssid = "AndroidHotspot06_A2_F1";
+const char* password = "****";
+const char* mqttUsername = "HyeonseoLee";
+const char* mqttPassword = "****";
+
+```
 </details>
 
 <details>
