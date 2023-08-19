@@ -334,7 +334,7 @@ if __name__ == '__main__':
 
 <details>
     <summary> User information </summary>
-
+Hide passwords and credentials and save them to a separate file to avoid security vulnerabilities
 ```sh
 mqttUserName = "HyeonseoLee"
 mqttPassword = "****"
