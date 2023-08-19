@@ -344,6 +344,12 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 
 </details>
 
+---
+### 3. HiveMQ 브로커 구성
+- 자체 HiveMQ 브로커 구축
+- TLS 인증 적용을 통한 MQTT 통신 보안 보장
+- 아두이노 및 라즈베리파이에 발행된 인증서 배포 및 TLS 연결 설정
+
 
 
 
