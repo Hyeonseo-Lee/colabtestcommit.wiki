@@ -224,6 +224,8 @@ const char* mqttPassword = "****";
 ```
 </details>
 
+📷 View
+
 ---
 
 <details>
