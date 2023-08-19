@@ -213,7 +213,9 @@ void printInSerial(sensorData sensorData, char* currentTime) {
 </details>
 
 <details>
-    <summary> User information </summary>
+    <summary> User information 
+(Hide passwords and credentials and save them to a separate file to avoid security vulnerabilities)
+</summary>
 
 ```sh
 const char* ssid = "AndroidHotspot06_A2_F1";
