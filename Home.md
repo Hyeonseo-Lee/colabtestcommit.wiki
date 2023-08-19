@@ -350,6 +350,11 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 - TLS 인증 적용을 통한 MQTT 통신 보안 보장
 - 아두이노 및 라즈베리파이에 발행된 인증서 배포 및 TLS 연결 설정
 
+---
+### 4. 데이터 확인 방법
+- MQTT Explorer를 사용하여 HiveMQ Broker에 전송된 데이터 확인
+- JSON 형식의 센서 데이터 및 base64 인코딩된 이미지 데이터 검토
+
 
 
 
