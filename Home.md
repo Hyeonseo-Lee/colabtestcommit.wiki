@@ -227,6 +227,7 @@ const char* mqttPassword = "****";
 📷 View
 <details>
     <summary> MQTT explorer </summary>
+<img width="751" alt="KakaoTalk_20230816_164047568" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/582e7330-9de1-4d1d-ba6a-052f077223a3">
 
 </details>
 
