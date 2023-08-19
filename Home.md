@@ -333,9 +333,11 @@ if __name__ == '__main__':
 </details>
 
 <details>
-    <summary> User information </summary>
-Hide passwords and credentials and save them to a separate file to avoid security vulnerabilities
+    <summary> User information 
+(Hide passwords and credentials and save them to a separate file to avoid security vulnerabilities) </summary>
+
 ```sh
+
 mqttUserName = "HyeonseoLee"
 mqttPassword = "****"
 mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
