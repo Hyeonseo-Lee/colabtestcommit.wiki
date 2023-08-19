@@ -306,6 +306,7 @@ if __name__ == '__main__':
 ```
 
 </details>
+<summary> User information </summary>
 
 ```sh
 mqttUserName = "HyeonseoLee"
