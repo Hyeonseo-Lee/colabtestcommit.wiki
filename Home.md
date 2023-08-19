@@ -323,17 +323,16 @@ if __name__ == '__main__':
     main(userName, password, brokerAddress, 15, 6)
 
 ```
-
 </details>
-    <summary> User information </summary>
 
+<details>
+    <summary> User information </summary>
 ```sh
 mqttUserName = "HyeonseoLee"
 mqttPassword = "****"
 mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 
 ```
-
 </details>
 
 
