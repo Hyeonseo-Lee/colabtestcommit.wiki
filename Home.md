@@ -214,7 +214,7 @@ void printInSerial(sensorData sensorData, char* currentTime) {
 
 <details>
     <summary> User information 
-(Hide passwords and credentials and save them to a separate file to avoid security vulnerabilities)
+
 </summary>
 
 ```sh
