@@ -362,6 +362,15 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 - MQTT Explorer를 사용하여 HiveMQ Broker에 전송된 데이터 확인
 - JSON 형식의 센서 데이터 및 base64 인코딩된 이미지 데이터 검토
 
+📷 View
+<details>
+    <summary> MQTT explorer </summary>
+
+<img width="948" alt="image (1)" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/ef48743e-af80-4d43-9b45-1ea125f6d648">
+</details>
+
+</details>
+
 
 
 
