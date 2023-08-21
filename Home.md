@@ -373,13 +373,17 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 </details>
 
 ---
-### 5. Conclusions
+### 5. Apply AlexNet
+
+---
+### 6. Conclusions
 
 Through this project, we applied TLS authentication to MQTT communication between Arduino and Raspberry Pi to improve the security of data transmission. In the future, we will consider introducing stronger encryption technologies and optimizing the network of various sensor and device combinations.
 
 ---
-### 6. References
+### 7. References
 
 ﻿https://www.hivemq.com/article/mqtt-on-arduino-nodemcu-esp8266-hivemq-cloud/
 
 ﻿https://www.hivemq.com/article/mqtt-client-library-paho-python/
+
