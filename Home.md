@@ -3,18 +3,18 @@
 ✔️ Purpose
 - It aims to secure IoT transmission using TLS authentication and MQTT communication to safely send sensor data and photos from Arduino and Raspberry Pi to HiveMQ brokers.
 
-✔️ 시스템 구조
-- 2개의 아두이노 (센서 데이터 제공)
-- 라즈베리파이 (사진 캡처 및 제공)
-- HiveMQ Broker (데이터 수신 및 릴레이)
+✔️ System structure
+- Two Arduino (sensor data provided)
+- Raspberry Pi (captured and provided by photo)
+- HiveMQ Broker (Data Received and Relay)
 --- 
-### 1. 아두이노 센서 데이터 처리 및 전송
+### 1. Arduino sensor data processing and transmission
 
-- 센서 데이터 수집 및 JSON 형태화
-- Adafruit MQTT 라이브러리를 이용하여 HiveMQ Broker와 연결
-- SSL/TLS 연결 설정 및 인증서와 개인 키 로드
-- HiveMQ Broker에 센서 데이터 JSON 형식으로 publish
-- 비밀번호 및 인증서 파일을 별도로 보관하여 코드에서 분리, 보안 성능 향상
+- Sensor data collection and JSON shaping
+- Use Adafruit MQTT library to connect with HiveMQ broker
+- Establishing SSL/TLS connections and loading certificates and private keys
+- Publish sensor data to HiveMQ broker in JSON format
+- Separate password and certificate files from code, improving security
 
 💻 code
 <details>
@@ -221,8 +221,8 @@ const char* ssid = "AndroidHotspot06_A2_F1";
 const char* password = "****";
 const char* mqttUsername = "HyeonseoLee";
 const char* mqttPassword = "****";
-
 ```
+
 </details>
 
 📷 View
@@ -240,14 +240,14 @@ const char* mqttPassword = "****";
 </details>
 
 ---
-### 2. 라즈베리파이 이미지 캡처 및 전송
+### 2. Capture and send raspberry pie images
 
-- libcamera 라이브러리를 사용하여 사진 캡처 및 디스크 저장
-- 저장된 사진을 base64로 인코딩하여 JSON 형식으로 변환
-- paho-mqtt 라이브러리를 사용하여 Hive Broker와 연결
-- SSL/TLS 연결 설정 및 인증서와 개인 키 로드
-- HiveMQ Broker에 이미지 데이터 JSON 형식으로 publish
-- 비밀번호 및 인증서 파일을 별도로 보관하여 코드에서 분리, 보안 성능 향상
+- Capture pictures and save disks using the libcamera library
+- Encoding stored pictures into base64 and converting them to JSON format
+- Use the paho-mqtt library to connect with the Hive Broker
+- Establishing SSL/TLS connections and loading certificates and private keys
+- Publish image data to HiveMQ broker in JSON format
+- Separate password and certificate files from code, improving security
 
 <details>
     <summary> Raspberry pi </summary>
@@ -335,14 +335,12 @@ if __name__ == '__main__':
 </details>
 
 <details>
-    <summary> User information 
+    <summary> User information </summary>
 
 ```sh
-
 mqttUserName = "HyeonseoLee"
 mqttPassword = "****"
 mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
-
 ```
 
 </details>
@@ -355,15 +353,15 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 </details>
 
 ---
-### 3. HiveMQ 브로커 구성
-- 자체 HiveMQ 브로커 구축
-- TLS 인증 적용을 통한 MQTT 통신 보안 보장
-- 아두이노 및 라즈베리파이에 발행된 인증서 배포 및 TLS 연결 설정
+### 3. Configuring HiveMQ Brokers
+- Build Your Own HiveMQ Broker
+- Secure MQTT communication with TLS authentication
+- Distributing certificates issued to Arduino and Raspberry Pi and establishing TLS connections
 
 ---
-### 4. 데이터 확인 방법
-- MQTT Explorer를 사용하여 HiveMQ Broker에 전송된 데이터 확인
-- JSON 형식의 센서 데이터 및 base64 인코딩된 이미지 데이터 검토
+### 4. How to check your data
+- Use MQTT Explorer to check the data sent to the HiveMQ broker
+- Review of sensor data and base64 encoded image data in JSON format
 
 📷 View
 <details>
@@ -385,7 +383,3 @@ Through this project, we applied TLS authentication to MQTT communication betwee
 ﻿https://www.hivemq.com/article/mqtt-on-arduino-nodemcu-esp8266-hivemq-cloud/
 
 ﻿https://www.hivemq.com/article/mqtt-client-library-paho-python/
-
-
-
-
