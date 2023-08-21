@@ -376,7 +376,9 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 ### 5. Apply AlexNet
 
 <img width="960" alt="AlexNet accuracy" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/0d05ef3b-9ff2-4160-aa37-a21d21ec8d6a">
+
 ![AlexNet 학습 결과](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/e6e853bf-2c19-448f-8897-708a726be7ad)
+
 ![AlextNet valloss](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1b64dfef-db69-4656-a8d5-afb5b42db094)
 
 ---
