@@ -1,6 +1,7 @@
 📌 MQTT(Message Queueing Telemetry Transport)
 ---
 ✔️ Why MQTT?
+- SSL/TLS encryption and client authentication and communication encryption can be used to secure MQTT communication. In implementing multi-to-one communication, the mqtt protocol was used to establish a simple and efficient communication structure network that can share data between multiple terminals.
 
 ✔️ Purpose
 - It aims to secure IoT transmission using TLS authentication and MQTT communication to safely send sensor data and photos from Arduino and Raspberry Pi to HiveMQ brokers.
