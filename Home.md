@@ -1,5 +1,7 @@
 📌 MQTT(Message Queueing Telemetry Transport)
 ---
+✔️ Why MQTT?
+
 ✔️ Purpose
 - It aims to secure IoT transmission using TLS authentication and MQTT communication to safely send sensor data and photos from Arduino and Raspberry Pi to HiveMQ brokers.
 
