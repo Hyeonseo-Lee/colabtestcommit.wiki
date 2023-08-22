@@ -411,9 +411,6 @@ Using Kaggle data set, data was pretreated and then learned with the AlexNet mod
 
 </details>
 
-</details>
-
-
 
 ---
 ### 6. Conclusions
