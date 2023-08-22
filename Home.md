@@ -395,7 +395,6 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 <img width="948" alt="image (1)" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/ef48743e-af80-4d43-9b45-1ea125f6d648">
 </details>
 
-</details>
 
 ---
 ### 5. Apply AlexNet
