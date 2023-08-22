@@ -409,7 +409,6 @@ Using Kaggle data set, data was pretreated and then learned with the AlexNet mod
 ![AlexNet 학습 결과](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/e6e853bf-2c19-448f-8897-708a726be7ad)
 
 ![AlextNet valloss](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1b64dfef-db69-4656-a8d5-afb5b42db094)
-
 </details>
 
 
