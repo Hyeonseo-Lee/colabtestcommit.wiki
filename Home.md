@@ -400,11 +400,20 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 ---
 ### 5. Apply AlexNet
 
+Using Kaggle data set, data was pretreated and then learned with the AlexNet model to enable classification. The momentum was set to determine the direction of progress based on previous weight updates and to improve model performance by reducing the learning rate when the verification loss did not improve. After learning, the following results were obtained for each of the train set and validation set, and we will develop an AI that effectively classifies weeds through future developments.
+
+<details>
+    <summary> Results </summary>
+
 <img width="960" alt="AlexNet accuracy" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/0d05ef3b-9ff2-4160-aa37-a21d21ec8d6a">
-
 ![AlexNet 학습 결과](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/e6e853bf-2c19-448f-8897-708a726be7ad)
-
 ![AlextNet valloss](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1b64dfef-db69-4656-a8d5-afb5b42db094)
+
+</details>
+
+</details>
+
+
 
 ---
 ### 6. Conclusions
