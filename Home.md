@@ -17,6 +17,7 @@
 - Establishing SSL/TLS connections and loading certificates and private keys
 - Publish sensor data to HiveMQ broker in JSON format
 - Separate password and certificate files from code, improving security
+- Establish an mqtt broker support failure handling mechanism (automatically connects to another broker to transfer data if the broker itself stops working due to a flaw)
 
 💻 code
 <details>
