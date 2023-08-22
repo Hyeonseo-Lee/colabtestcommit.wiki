@@ -405,8 +405,10 @@ Using Kaggle data set, data was pretreated and then learned with the AlexNet mod
     <summary> Results </summary>
 
 <img width="960" alt="AlexNet accuracy" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/0d05ef3b-9ff2-4160-aa37-a21d21ec8d6a">
-<![AlexNet 학습 결과](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/e6e853bf-2c19-448f-8897-708a726be7ad)>
-<![AlextNet valloss](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1b64dfef-db69-4656-a8d5-afb5b42db094)>
+
+![AlexNet 학습 결과](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/e6e853bf-2c19-448f-8897-708a726be7ad)
+
+![AlextNet valloss](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1b64dfef-db69-4656-a8d5-afb5b42db094)
 
 </details>
 
