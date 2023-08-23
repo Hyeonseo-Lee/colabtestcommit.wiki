@@ -11,7 +11,7 @@
 - Raspberry Pi (captured and provided by photo)
 - HiveMQ Broker (Data Received and Relay)
 --- 
-### 1. Arduino sensor data processing and transmission
+###  Arduino sensor data processing and transmission
 
 - Sensor data collection and JSON shaping
 - Use Adafruit MQTT library to connect with HiveMQ broker
@@ -266,7 +266,7 @@ const char* mqttPassword = "****";
 </details>
 
 ---
-### 2. Capture and send raspberry pie images
+### Capture and send raspberry pie images
 
 - Capture pictures and save disks using the libcamera library
 - Encoding stored pictures into base64 and converting them to JSON format
@@ -379,13 +379,13 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 </details>
 
 ---
-### 3. Configuring HiveMQ Brokers
+###  Configuring HiveMQ Brokers
 - Build Your Own HiveMQ Broker
 - Secure MQTT communication with TLS authentication
 - Distributing certificates issued to Arduino and Raspberry Pi and establishing TLS connections
 
 ---
-### 4. How to check your data
+###  How to check your data
 - Use MQTT Explorer to check the data sent to the HiveMQ broker
 - Review of sensor data and base64 encoded image data in JSON format
 
@@ -396,32 +396,50 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 <img width="948" alt="image (1)" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/ef48743e-af80-4d43-9b45-1ea125f6d648">
 </details>
 
-
 ---
-### 5. Apply AlexNet
+📌 Yolov5(You Only Look Once)
+---
+✔️ Why Yolo?
+- YOLO (You Only Look Once) is a state-of-the-art real-time object detection system. It is used for object detection and object recognition with faster and more accurate data processing. 
 
-Using Kaggle data set, data was pretreated and then learned with the AlexNet model to enable classification. The momentum was set to determine the direction of progress based on previous weight updates and to improve model performance by reducing the learning rate when the verification loss did not improve. After learning, the following results were obtained for each of the train set and validation set, and we will develop an AI that effectively classifies weeds through future developments.
+✔️ Purpose
+- For unskilled farmers or large-scale farms, it is difficult to get a full picture of where the weeds are located, which makes it difficult to manage. Therefore, we used the Yolo model to draw a rounded box with our trained AI model to get an overview. We used the Yolo model to draw a rounded box with our trained AI model to get an overview. 
+---
+- We used https://weed-ai.sydney.edu.au/datasets/27813558-2b3c-496f-aab4-5e724a056213 as the weed dataset and trained it with the Yolov5 model. The photos taken using the Raspberry Pi camera module were stored in Google cloud storage and sent back to us. We can feed these photos into the trained model and draw a rounded box around the weeds to show the farmer where the weeds are located.  
 
+📷 View
 <details>
-    <summary> Results </summary>
+    <summary> The Learning Process </summary>
 
-<img width="960" alt="AlexNet accuracy" src="https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/0d05ef3b-9ff2-4160-aa37-a21d21ec8d6a">
+![confusion_matrix](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/81486b0f-34e9-4b69-8f00-24a28f8fb396)
+![confusion_matrix](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/46b6dbcf-a910-460e-bd56-39308fdee179)
+![F1_curve](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/b9f76a13-ef92-4fa8-af83-18c94b540144)
+![labels](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/213fdd81-36e8-4964-8643-c3f29938748e)
+![labels_correlogram](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/faaa7d92-6969-4f3f-b988-b5d6a8c24b03)
+![P_curve](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/5969bda1-cc38-4f9d-9cc0-b1208a4c7f6c)
+![PR_curve](https://github.com/Hyeonseo-Lee/
+![R_curve](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/9ae5af20-0e95-4911-8212-75e53bd7acff)
+colabtestcommit/assets/87067373/db5802f8-b052-48f1-b270-360d9b3c9a30)
+![results](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/6ce414cb-2454-4a00-bdf6-6c4423bdbec8)
+![val_batch1_pred](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/978cc9bb-48db-4135-94bf-285d3e5ff3f0
+![train_batch1](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1439be2b-f56e-458e-971b-6f83290dc531)
 
-![AlexNet 학습 결과](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/e6e853bf-2c19-448f-8897-708a726be7ad)
 
-![AlextNet valloss](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1b64dfef-db69-4656-a8d5-afb5b42db094)
+
 </details>
 
+--- 
+###  Conclusions
+
+Through this project, we improved the security of data transmission by applying TLS authentication to MQTT communication between Arduino and Raspberry Pi. We also enabled weed detection and comprehensive management of large-scale farms through Yolo.In the future, we will consider introducing stronger encryption technologies and optimizing the network for different combinations of sensors and devices. We will continue to develop Yolo to enable faster and more accurate weed classification and follow-up actions such as alerts. 
 
 ---
-### 6. Conclusions
-
-Through this project, we applied TLS authentication to MQTT communication between Arduino and Raspberry Pi to improve the security of data transmission. In the future, we will consider introducing stronger encryption technologies and optimizing the network of various sensor and device combinations.
-
----
-### 7. References
+###  References
 
 ﻿https://www.hivemq.com/article/mqtt-on-arduino-nodemcu-esp8266-hivemq-cloud/
 
 ﻿https://www.hivemq.com/article/mqtt-client-library-paho-python/
+
+
+
 
