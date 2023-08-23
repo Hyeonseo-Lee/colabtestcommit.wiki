@@ -419,7 +419,6 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 ![P_curve](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/5969bda1-cc38-4f9d-9cc0-b1208a4c7f6c)
 ![PR_curve](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/f0695d20-cce4-4584-9be1-9141da4a4552)
 ![R_curve](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/9ae5af20-0e95-4911-8212-75e53bd7acff)
-colabtestcommit/assets/87067373/db5802f8-b052-48f1-b270-360d9b3c9a30)
 ![results](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/6ce414cb-2454-4a00-bdf6-6c4423bdbec8)
 ### <train_batch1>
 ![train_batch1](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/1439be2b-f56e-458e-971b-6f83290dc531)
