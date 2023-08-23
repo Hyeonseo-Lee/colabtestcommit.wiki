@@ -410,8 +410,8 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 💻 code
 <details>
     <summary> AI </summary>
-```sh
 
+```sh
 from google.colab import drive
 drive.mount('/content/drive')
 Yolo_Directory = 'weedai_yolo'
@@ -592,8 +592,8 @@ DETECTION_FILES = image_path # e.g. 'test_video.mp4' OR test_image_directory OR 
 CONFIDENCE_THRESHOLD = 0.50 # this should be between 0 and 1. It changes the cutoff value for a detection. Lower = more sensitive, higher = less sensitive
 
 !python detect.py --source datasets/{DETECTION_FILES} --weights runs/train/{RUN_NAME}/weights/best.pt --name {RUN_NAME} --img {IMAGE_SIZE} --conf-thres 0.50
-
 ```sh
+
 </details>
 
 
