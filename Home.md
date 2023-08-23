@@ -409,7 +409,7 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 
 📷 View
 <details>
-    <summary> The Learning Process </summary>
+    <summary> Yolo train results </summary>
 
 ![confusion_matrix](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/81486b0f-34e9-4b69-8f00-24a28f8fb396)
 ![confusion_matrix](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/46b6dbcf-a910-460e-bd56-39308fdee179)
@@ -426,11 +426,6 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 ![val_batch1_pred](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/978cc9bb-48db-4135-94bf-285d3e5ff3f0)
 ### <val_batch1_labels>
 ![val_batch1_labels](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/22450276-c7e4-4c10-8240-37ea598d8467)
-
-
-
-
-
 
 </details>
 
