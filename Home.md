@@ -409,7 +409,7 @@ mqttBrokerAddress = "9c500c1053df40c795c005da44aee8f0.s2.eu.hivemq.cloud"
 
 📷 View
 <details>
-    <summary> Yolo train results </summary>
+    <summary> Yolov5 </summary>
 
 ![confusion_matrix](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/81486b0f-34e9-4b69-8f00-24a28f8fb396)
 ![confusion_matrix](https://github.com/Hyeonseo-Lee/colabtestcommit/assets/87067373/46b6dbcf-a910-460e-bd56-39308fdee179)
